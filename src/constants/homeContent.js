@@ -5,7 +5,7 @@ export const heroContent = {
 }
 
 export const statsData = [
-  { label: 'Peserta', value: 2500, prefix: '+' },
+  { label: 'Pendaftar', value: 2500, prefix: '+' },
   { label: 'Standar Keselamatan', value: 100, suffix: '%' },
   { label: 'Hari Festival', value: 5, prefix: '' },
   { label: 'Total Hadiah', value: 5000, prefix: '$', suffix: '' },

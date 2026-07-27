@@ -51,6 +51,9 @@ const chartData = computed(() => ({
           <h1 class="text-2xl font-display font-bold text-forest">Traffic</h1>
           <p class="text-granite/50 font-body text-sm mt-1">Statistik kunjungan halaman</p>
         </div>
+        <div v-if="error" class="mt-4 p-4 rounded-lg bg-red-50 border border-red-200 text-red-600 text-sm font-body">
+          {{ error }}
+        </div>
         <div class="flex gap-2">
           <button
             v-for="d in [7, 14, 30]"

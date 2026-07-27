@@ -11,8 +11,8 @@ import { Chart as ChartJS, CategoryScale, LinearScale, PointElement, LineElement
 
 ChartJS.register(CategoryScale, LinearScale, PointElement, LineElement, BarElement, Title, Tooltip, Legend, Filler)
 
-const { stats, categoryBreakdown, registrationsPerDay, loading, fetchStats } = useRegistrationsStats()
-const { summary: trafficSummary, pageViewsPerDay, fetchTraffic } = useTraffic()
+const { stats, categoryBreakdown, registrationsPerDay, loading, error: statsError, fetchStats } = useRegistrationsStats()
+const { summary: trafficSummary, pageViewsPerDay, loading: trafficLoading, error: trafficError, fetchTraffic } = useTraffic()
 
 onMounted(() => {
   fetchStats()
@@ -106,6 +106,11 @@ const barOptions = {
     <div v-motion :initial="{ opacity: 0 }" :visible="{ opacity: 1 }">
       <h1 class="text-2xl font-display font-bold text-forest">Dashboard</h1>
       <p class="text-granite/50 font-body text-sm mt-1">Ringkasan pendaftaran HICFEST 2026</p>
+
+      <!-- Error states -->
+      <div v-if="statsError || trafficError" class="mt-6 p-4 rounded-lg bg-red-50 border border-red-200 text-red-600 text-sm font-body">
+        {{ statsError || trafficError }}
+      </div>
 
       <!-- Stat Cards -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-6">

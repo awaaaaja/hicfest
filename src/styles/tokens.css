@@ -1,13 +1,103 @@
 @import "tailwindcss";
 
 @theme {
+  /* Brand */
   --color-forest: #1B3A2B;
+  --color-forest-50: #E8EDE8;
+  --color-forest-100: #C4D1C6;
+  --color-forest-200: #9DB3A0;
+  --color-forest-300: #75947A;
+  --color-forest-400: #587D5E;
+  --color-forest-500: #1B3A2B;
+  --color-forest-600: #163024;
+  --color-forest-700: #11261D;
+  --color-forest-800: #0D1D16;
+  --color-forest-900: #08130F;
+
   --color-canyon: #E8630C;
+  --color-canyon-50: #FEF0E6;
+  --color-canyon-100: #FCD9BF;
+  --color-canyon-200: #FABF95;
+  --color-canyon-300: #F7A46A;
+  --color-canyon-400: #F08E47;
+  --color-canyon-500: #E8630C;
+  --color-canyon-600: #D4550A;
+  --color-canyon-700: #B04508;
+  --color-canyon-800: #8C3706;
+  --color-canyon-900: #682904;
+
+  --color-gold: #C9A24B;
+  --color-gold-50: #F9F3E7;
+  --color-gold-100: #F0E2C3;
+  --color-gold-200: #E5CF9B;
+  --color-gold-300: #D9BC73;
+  --color-gold-400: #D1AE56;
+  --color-gold-500: #C9A24B;
+  --color-gold-600: #B88C3E;
+  --color-gold-700: #A37630;
+  --color-gold-800: #8E6124;
+  --color-gold-900: #794C18;
+
   --color-limestone: #F5F1E6;
   --color-granite: #4A4F45;
-  --color-gold: #C9A24B;
+  --color-granite-50: #F2F3F0;
+  --color-granite-100: #DEE0DA;
+  --color-granite-200: #C8CBC3;
+  --color-granite-300: #B1B5AB;
+  --color-granite-400: #9EA399;
+  --color-granite-500: #4A4F45;
+  --color-granite-600: #3E433B;
+  --color-granite-700: #323730;
+  --color-granite-800: #272B25;
+  --color-granite-900: #1C1F1A;
 
+  /* Glass */
+  --color-glass-white: rgba(255, 255, 255, 0.6);
+  --color-glass-white-heavy: rgba(255, 255, 255, 0.85);
+  --color-glass-forest: rgba(27, 58, 43, 0.6);
+  --color-glass-dark: rgba(0, 0, 0, 0.3);
+  --color-glass-border: rgba(255, 255, 255, 0.15);
+
+  /* Surfaces */
+  --color-surface-white: #FFFFFF;
+  --color-surface-warm: #FDFCF9;
+  --color-surface-dark: #0D1D16;
+
+  /* Fonts */
   --font-display: 'Fraunces', serif;
   --font-body: 'Inter', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
+
+  /* Spacing rhythm */
+  --spacing-section: 6rem;
+  --spacing-section-lg: 8rem;
+
+  /* Radius */
+  --radius-card: 1rem;
+  --radius-glass: 1.25rem;
+  --radius-button: 0.75rem;
+
+  /* Shadows */
+  --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.08);
+  --shadow-glass-lg: 0 16px 48px rgba(0, 0, 0, 0.12);
+  --shadow-elevation: 0 4px 20px rgba(27, 58, 43, 0.12);
+  --shadow-glow-canyon: 0 0 20px rgba(232, 99, 12, 0.3);
+  --shadow-glow-gold: 0 0 20px rgba(201, 162, 75, 0.3);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  ::selection {
+    background-color: var(--color-canyon);
+    color: white;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-canyon);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
 }
