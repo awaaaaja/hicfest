@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <pattern id="contour-logo_fpti_sumbar" patternUnits="userSpaceOnUse" width="80" height="80" opacity="0.04">
+      <path d="M0 40 Q20 20 40 40 T80 40" fill="none" stroke="#FFFFFF" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="radial-gradient(circle, rgba(27,58,43,0.1) 0%, rgba(27,58,43,0.05) 100%)"/>
+  <rect width="400" height="400" fill="url(#contour-logo_fpti_sumbar)"/>
+  <circle cx="200" cy="200" r="120" fill="none" stroke="#1B3A2B" stroke-width="2" opacity="0.3"/><path d="M140 260 L200 120 L260 260Z" fill="#1B3A2B" opacity="0.2"/>
+  <text x="200" y="192" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="Inter, sans-serif" font-size="22" font-weight="600" opacity="0.9">Logo FPTI Sumbar</text>
+  <text x="200" y="234" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="Inter, sans-serif" font-size="11" opacity="0.5">400×400</text>
+</svg>

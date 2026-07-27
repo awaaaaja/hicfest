@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <defs>
+    <pattern id="contour-vertical_warrior_poster" patternUnits="userSpaceOnUse" width="80" height="80" opacity="0.04">
+      <path d="M0 40 Q20 20 40 40 T80 40" fill="none" stroke="#FFFFFF" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1200" fill="linear-gradient(180deg, #1B3A2B 0%, #0F1E15 100%)"/>
+  <rect width="900" height="1200" fill="url(#contour-vertical_warrior_poster)"/>
+  <path d="M270 1200 L180 360 L360 600 L450 180 L540 480 L630 300 L720 660 L630 1200Z" fill="#E8630C" opacity="0.15"/>
+  <text x="450" y="592" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="Inter, sans-serif" font-size="50" font-weight="600" opacity="0.9">Vertical Warrior Poster</text>
+  <text x="450" y="662" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="Inter, sans-serif" font-size="25" opacity="0.5">900×1200</text>
+</svg>

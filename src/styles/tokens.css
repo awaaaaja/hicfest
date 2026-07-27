@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #1B3A2B;
+  --color-canyon: #E8630C;
+  --color-limestone: #F5F1E6;
+  --color-granite: #4A4F45;
+  --color-gold: #C9A24B;
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

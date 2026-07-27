@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <pattern id="contour-program_fun_climbing" patternUnits="userSpaceOnUse" width="80" height="80" opacity="0.04">
+      <path d="M0 40 Q20 20 40 40 T80 40" fill="none" stroke="#FFFFFF" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="linear-gradient(135deg, #4A4F45 0%, #1B3A2B 50%, #4A4F45 100%)"/>
+  <rect width="1200" height="900" fill="url(#contour-program_fun_climbing)"/>
+  <path d="M180 900 L300 450 L420 585 L540 315 L720 540 L840 270 L960 450 L1020 900Z" fill="#C9A24B" opacity="0.12"/>
+  <text x="600" y="442" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="Inter, sans-serif" font-size="50" font-weight="600" opacity="0.9">Fun Climbing</text>
+  <text x="600" y="512" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="Inter, sans-serif" font-size="25" opacity="0.5">1200×900</text>
+</svg>
