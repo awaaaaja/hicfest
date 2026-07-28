@@ -56,6 +56,16 @@ onMounted(async () => {
     yoyo: true,
     ease: 'power1.inOut',
   })
+
+  gsap.to(scrollHint, {
+    autoAlpha: 0,
+    scrollTrigger: {
+      trigger: heroRef.value,
+      start: 'center center',
+      end: 'bottom top',
+      scrub: 1,
+    },
+  })
 })
 
 onUnmounted(() => {
@@ -74,8 +84,8 @@ onUnmounted(() => {
         class="w-full h-full object-cover"
         loading="eager"
       />
-      <div class="absolute inset-0 bg-gradient-to-b from-forest/80 via-forest/50 to-forest/90"></div>
-      <div class="absolute inset-0 bg-gradient-to-r from-forest/40 to-transparent"></div>
+      <div class="absolute inset-0" style="background: radial-gradient(ellipse 120% 80% at 30% 100%, rgba(27,58,43,0.92) 0%, rgba(27,58,43,0.55) 45%, rgba(27,58,43,0.3) 100%);"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-forest/60 to-transparent"></div>
     </div>
 
     <svg class="hero-contour absolute inset-0 w-full h-full opacity-15" viewBox="0 0 1440 900" preserveAspectRatio="none">
@@ -117,7 +127,7 @@ onUnmounted(() => {
     </div>
 
     <div class="scroll-hint absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/50">
-      <span class="text-[10px] font-mono uppercase tracking-[0.2em]">Scroll</span>
+      <span class="text-xs font-mono uppercase tracking-[0.2em]">Scroll</span>
       <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
       </svg>

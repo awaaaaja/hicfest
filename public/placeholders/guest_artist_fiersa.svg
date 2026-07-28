@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" data-dimension="400x400" data-key="guest_artist_fiersa">
+  <rect width="400" height="400" fill="radial-gradient(circle at 50% 50%, #1B3A2B08 0%, #1B3A2B03 100%)"/>
+  <circle cx="200" cy="200" r="128" fill="none" stroke="#1B3A2B" stroke-width="1.5" opacity="0.2"/>
+      <path d="M152 248 L200 120 L248 248Z" fill="#1B3A2B" opacity="0.15"/>
+      <text x="200" y="204" text-anchor="middle" dominant-baseline="middle" fill="#1B3A2B" font-family="Inter, sans-serif" font-size="13" font-weight="600" opacity="0.9">Fiersa Besari</text>
+</svg>

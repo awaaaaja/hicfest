@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
-  <defs>
-    <pattern id="contour-hero_background" patternUnits="userSpaceOnUse" width="80" height="80" opacity="0.04">
-      <path d="M0 40 Q20 20 40 40 T80 40" fill="none" stroke="#FFFFFF" stroke-width="0.5"/>
-    </pattern>
-  </defs>
-  <rect width="1600" height="900" fill="linear-gradient(135deg, #1B3A2B 0%, #4A4F45 50%, #1B3A2B 100%)"/>
-  <rect width="1600" height="900" fill="url(#contour-hero_background)"/>
-  <path d="M160 900 L320 360 L480 540 L640 270 L880.0000000000001 495.00000000000006 L1040 225 L1200 405 L1360 315 L1440 450 L1520 900Z" fill="#E8630C" opacity="0.15"/>
-  <text x="800" y="442" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="Inter, sans-serif" font-size="50" font-weight="600" opacity="0.9">Hero Background</text>
-  <text x="800" y="512" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="Inter, sans-serif" font-size="25" opacity="0.5">1600×900</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" data-dimension="1600x900" data-key="hero_background">
+  <rect width="1600" height="900" fill="linear-gradient(135deg, #1B3A2B 0%, #4A4F45 60%, #1B3A2Bcc 100%)"/>
+  <path d="M80 900 L192 405 L288 495.00000000000006 L400 315 L528 450 L640 252.00000000000003 L768 378 L880.0000000000001 180 L992 342 L1120 135 L1248 288 L1360 198 L1472 360 L1552 270 L1600 900" fill="#E8630C" opacity="0.18"/>
+      <path d="M128 900 L240 495.00000000000006 L352 558 L480 432 L608 522 L720 360 L832 450 L927.9999999999999 315 L1040 432 L1152 252.00000000000003 L1280 378 L1408 297 L1520 432 L1600 342 L1600 900" fill="#4A4F45" opacity="0.15"/>
+      <path d="M0 180.2929554530843 L160 183.54184737537844 L320 159.13785099070063 L480 127.20034072458154 L640 114.05954205053084 L800 130.54911698874696 L960 163.07457359330766 L1120 184.82096608757075 L1280 177.85992708039316 L1440 147.93034244802686 L1600 119.70704454691574" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.03"/>
+      <path d="M0 332.73470736572455 L160 307.12086316249025 L320 275.6363693352845 L480 264.23797124346885 L640 282.32284447441884 L800 314.9812861156971 L960 335.2887136039427 L1120 326.50308474184345 L1280 295.8675310990838 L1440 268.63890670712493 L1600 267.26529263427545" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.05"/>
+      <path d="M0 455.0803202901552 L160 424.1529901975515 L320 414.53469735436835 L480 434.15504607606545 L640 466.8384421661467 L800 485.63972987761605 L960 475.0585730693536 L1120 443.8183895097027 L1280 417.67450796742 L1440 418.1807155106006 L1600 444.9196797098448" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.07"/>
+      <path d="M0 572.7551101689146 L160 564.9487388453911 L320 586.0396610692231 L480 618.6398984735787 L640 635.872853784774 L800 623.53117035109 L960 591.7896960183314 L1120 566.8170384543839 L1280 569.201393133866 L1440 596.9770277314815 L1600 627.2448898310854" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.09"/>
+      <path d="M0 715.478726112127 L160 737.9704553516054 L320 770.3796960156326 L480 785.9873141767796 L640 771.9259290698212 L800 739.7881613233238 L960 716.0693345842985 L1120 720.3239492130369 L1280 749.0443754179829 L1440 778.5526467148874 L1600 784.521273887873" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.11"/>
+      <text x="800" y="438" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-family="Fraunces, Georgia, serif" font-size="56" font-weight="700" opacity="0.85" letter-spacing="0.02em">Hero Background</text>
+      <text x="800" y="514" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="28" opacity="0.3">HICFEST 2026</text>
 </svg>

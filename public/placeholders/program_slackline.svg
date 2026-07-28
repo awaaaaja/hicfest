@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
-  <defs>
-    <pattern id="contour-program_slackline" patternUnits="userSpaceOnUse" width="80" height="80" opacity="0.04">
-      <path d="M0 40 Q20 20 40 40 T80 40" fill="none" stroke="#FFFFFF" stroke-width="0.5"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="900" fill="linear-gradient(135deg, #4A4F45 0%, #1B3A2B 50%, #4A4F45 100%)"/>
-  <rect width="1200" height="900" fill="url(#contour-program_slackline)"/>
-  <path d="M180 900 L300 450 L420 585 L540 315 L720 540 L840 270 L960 450 L1020 900Z" fill="#C9A24B" opacity="0.12"/>
-  <text x="600" y="442" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="Inter, sans-serif" font-size="50" font-weight="600" opacity="0.9">Slackline</text>
-  <text x="600" y="512" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="Inter, sans-serif" font-size="25" opacity="0.5">1200×900</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" data-dimension="1200x900" data-key="program_slackline">
+  <rect width="1200" height="900" fill="linear-gradient(135deg, #1B3A2B 0%, #4A4F45 60%, #1B3A2Bcc 100%)"/>
+  <path d="M60 900 L144 405 L216 495.00000000000006 L300 315 L396 450 L480 252.00000000000003 L576 378 L660 180 L744 342 L840 135 L936 288 L1020 198 L1104 360 L1164 270 L1200 900" fill="#E8630C" opacity="0.18"/>
+      <path d="M96 900 L180 495.00000000000006 L264 558 L360 432 L456 522 L540 360 L624 450 L696 315 L780 432 L864 252.00000000000003 L960 378 L1056 297 L1140 432 L1200 342 L1200 900" fill="#4A4F45" opacity="0.15"/>
+      <path d="M0 180.2929554530843 L120 183.54184737537844 L240 159.13785099070063 L360 127.20034072458154 L480 114.05954205053084 L600 130.54911698874696 L720 163.07457359330766 L840 184.82096608757075 L960 177.85992708039316 L1080 147.93034244802686 L1200 119.70704454691574" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.03"/>
+      <path d="M0 332.73470736572455 L120 307.12086316249025 L240 275.6363693352845 L360 264.23797124346885 L480 282.32284447441884 L600 314.9812861156971 L720 335.2887136039427 L840 326.50308474184345 L960 295.8675310990838 L1080 268.63890670712493 L1200 267.26529263427545" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.05"/>
+      <path d="M0 455.0803202901552 L120 424.1529901975515 L240 414.53469735436835 L360 434.15504607606545 L480 466.8384421661467 L600 485.63972987761605 L720 475.0585730693536 L840 443.8183895097027 L960 417.67450796742 L1080 418.1807155106006 L1200 444.9196797098448" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.07"/>
+      <path d="M0 572.7551101689146 L120 564.9487388453911 L240 586.0396610692231 L360 618.6398984735787 L480 635.872853784774 L600 623.53117035109 L720 591.7896960183314 L840 566.8170384543839 L960 569.201393133866 L1080 596.9770277314815 L1200 627.2448898310854" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.09"/>
+      <path d="M0 715.478726112127 L120 737.9704553516054 L240 770.3796960156326 L360 785.9873141767796 L480 771.9259290698212 L600 739.7881613233238 L720 716.0693345842985 L840 720.3239492130369 L960 749.0443754179829 L1080 778.5526467148874 L1200 784.521273887873" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.11"/>
+      <text x="600" y="438" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-family="Fraunces, Georgia, serif" font-size="56" font-weight="700" opacity="0.85" letter-spacing="0.02em">Slackline</text>
+      <text x="600" y="514" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="28" opacity="0.3">HICFEST 2026</text>
 </svg>

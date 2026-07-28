@@ -4,6 +4,13 @@ import { Bars3Icon, XMarkIcon } from '@heroicons/vue/24/outline'
 
 const scrolled = ref(false)
 const mobileOpen = ref(false)
+const navLinks = [
+  { to: '/', label: 'Beranda' },
+  { to: '/', label: 'Tentang', hash: '#tentang' },
+  { to: '/', label: 'Program', hash: '#program-event' },
+  { to: '/', label: 'Kompetisi', hash: '#kompetisi' },
+  { to: '/', label: 'Lokasi', hash: '#lokasi' },
+]
 
 function onScroll() {
   scrolled.value = window.scrollY > 50
@@ -60,7 +67,7 @@ onUnmounted(() => {
 
         <div class="hidden md:flex items-center gap-8">
           <router-link
-            v-for="link in [{ to: '/', label: 'Beranda' }, { to: '/', label: 'Tentang', hash: '#tentang' }, { to: '/', label: 'Program', hash: '#program-event' }, { to: '/', label: 'Lokasi', hash: '#lokasi' }]"
+            v-for="link in navLinks"
             :key="link.label"
             :to="link.hash ? link.to + link.hash : link.to"
             class="relative text-sm font-body font-medium transition-colors duration-200 group"
@@ -88,7 +95,7 @@ onUnmounted(() => {
         <div class="absolute right-0 top-0 h-full w-72 bg-white shadow-glass-lg">
           <div class="flex flex-col gap-1 pt-24 px-6">
             <router-link
-              v-for="link in [{ to: '/', label: 'Beranda' }, { to: '/', label: 'Tentang', hash: '#tentang' }, { to: '/', label: 'Program', hash: '#program-event' }, { to: '/', label: 'Lokasi', hash: '#lokasi' }]"
+              v-for="link in navLinks"
               :key="link.label"
               :to="link.hash ? link.to + link.hash : link.to"
               class="text-granite-600 hover:text-forest text-lg font-body font-medium py-3 border-b border-granite-50 transition-colors"

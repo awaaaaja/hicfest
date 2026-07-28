@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
-  <defs>
-    <pattern id="contour-vertical_warrior_poster" patternUnits="userSpaceOnUse" width="80" height="80" opacity="0.04">
-      <path d="M0 40 Q20 20 40 40 T80 40" fill="none" stroke="#FFFFFF" stroke-width="0.5"/>
-    </pattern>
-  </defs>
-  <rect width="900" height="1200" fill="linear-gradient(180deg, #1B3A2B 0%, #0F1E15 100%)"/>
-  <rect width="900" height="1200" fill="url(#contour-vertical_warrior_poster)"/>
-  <path d="M270 1200 L180 360 L360 600 L450 180 L540 480 L630 300 L720 660 L630 1200Z" fill="#E8630C" opacity="0.15"/>
-  <text x="450" y="592" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="Inter, sans-serif" font-size="50" font-weight="600" opacity="0.9">Vertical Warrior Poster</text>
-  <text x="450" y="662" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="Inter, sans-serif" font-size="25" opacity="0.5">900×1200</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" data-dimension="900x1200" data-key="vertical_warrior_poster">
+  <rect width="900" height="1200" fill="linear-gradient(180deg, #1B3A2B 0%, #4A4F45 60%, #1B3A2Bcc 100%)"/>
+  <path d="M45 1200 L108 540 L162 660 L225 420 L297 600 L360 336.00000000000006 L432 504 L495.00000000000006 240 L558 456 L630 180 L702 384 L765 264 L828 480 L873 360 L900 1200" fill="#E8630C" opacity="0.18"/>
+      <path d="M72 1200 L135 660 L198 744 L270 576 L342 696 L405 480 L468 600 L522 420 L585 576 L648 336.00000000000006 L720 504 L792 396 L855 576 L900 456 L900 1200" fill="#4A4F45" opacity="0.15"/>
+      <path d="M0 240.39060727077901 L90 244.72246316717127 L180 212.18380132093415 L270 169.60045429944205 L360 152.07938940070778 L450 174.0654893183293 L540 217.4327647910769 L630 246.42795478342765 L720 237.14656944052425 L810 197.24045659736916 L900 159.60939272922099" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.03"/>
+      <path d="M0 443.6462764876327 L90 409.4944842166537 L180 367.5151591137127 L270 352.3172949912918 L360 376.4304592992251 L450 419.9750481542628 L540 447.05161813859024 L630 435.33744632245794 L720 394.4900414654451 L810 358.18520894283324 L900 356.35372351236725" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.05"/>
+      <path d="M0 606.7737603868736 L90 565.5373202634021 L180 552.7129298058245 L270 578.8733947680873 L360 622.4512562215289 L450 647.5196398368214 L540 633.411430759138 L630 591.7578526796036 L720 556.8993439565601 L810 557.5742873474675 L900 593.2262396131264" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.07"/>
+      <path d="M0 763.6734802252195 L90 753.2649851271881 L180 781.3862147589641 L270 824.8531979647715 L360 847.8304717130319 L450 831.3748938014534 L540 789.0529280244418 L630 755.756051272512 L720 758.9351908451546 L810 795.9693703086419 L900 836.3265197747805" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.09"/>
+      <path d="M0 953.9716348161694 L90 983.9606071354739 L180 1027.1729280208435 L270 1047.9830855690395 L360 1029.234572093095 L450 986.3842150977651 L540 954.7591127790647 L630 960.4319322840493 L720 998.7258338906438 L810 1038.0701956198498 L900 1046.0283651838306" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.11"/>
+      <text x="450" y="588" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-family="Fraunces, Georgia, serif" font-size="56" font-weight="700" opacity="0.85" letter-spacing="0.02em">Vertical Warrior</text>
+      <text x="450" y="664" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="28" opacity="0.3">HICFEST 2026</text>
 </svg>

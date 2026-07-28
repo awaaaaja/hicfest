@@ -64,20 +64,20 @@ onUnmounted(() => {
 
 <template>
   <SectionShell class="bg-gradient-to-b from-forest via-forest-700 to-forest-800 -mt-16 relative z-20 pb-20 lg:pb-24">
-    <div ref="sectionRef" class="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">
+    <div ref="sectionRef" class="grid grid-cols-2 lg:grid-cols-4 gap-y-10 lg:gap-0">
       <div
         v-for="(item, i) in statsData"
         :key="item.label"
         v-motion
         :initial="{ opacity: 0, y: 20 }"
         :visible="{ opacity: 1, y: 0, transition: { delay: i * 100 } }"
-        class="relative bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-6 lg:p-8 text-center group hover:bg-white/10 transition-all duration-300"
+        class="relative text-center px-4"
       >
-        <div class="w-10 h-10 mx-auto mb-4 rounded-lg bg-canyon/10 flex items-center justify-center">
-          <svg class="w-5 h-5 text-canyon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
-            <path stroke-linecap="round" stroke-linejoin="round" :d="statIcon(i)"/>
-          </svg>
-        </div>
+        <div v-if="i > 0" class="hidden lg:block absolute left-0 top-1/4 bottom-1/4 w-px bg-gradient-to-b from-transparent via-gold/20 to-transparent"></div>
+        <div v-if="i > 0" class="block lg:hidden absolute top-0 left-1/4 right-1/4 h-px bg-gradient-to-r from-transparent via-gold/20 to-transparent"></div>
+        <svg class="w-8 h-8 mx-auto mb-3 text-canyon/70" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round" :d="statIcon(i)"/>
+        </svg>
         <div class="text-3xl sm:text-4xl lg:text-5xl font-mono font-bold text-canyon">
           {{ formatValue(item, displayValues[i]) }}
         </div>

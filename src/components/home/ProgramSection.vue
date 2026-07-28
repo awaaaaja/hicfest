@@ -1,7 +1,11 @@
 <script setup>
+import { ref } from 'vue'
 import { useSiteMedia } from '../../composables/useSiteMedia.js'
 import { programCards } from '../../constants/homeContent.js'
 import SectionShell from '../layout/SectionShell.vue'
+import ProgramModal from './ProgramModal.vue'
+
+const selectedCard = ref(null)
 
 function cardIcon(index) {
   const icons = [
@@ -32,7 +36,8 @@ function cardIcon(index) {
         v-motion
         :initial="{ opacity: 0, y: 30 }"
         :visible="{ opacity: 1, y: 0, transition: { delay: i * 80 } }"
-        class="group bg-white/70 backdrop-blur-sm border border-white/40 rounded-xl overflow-hidden shadow-glass hover:shadow-glass-lg transition-all duration-500 hover:-translate-y-2 cursor-default"
+        class="group bg-white/70 backdrop-blur-sm border border-white/40 rounded-xl overflow-hidden shadow-glass hover:shadow-glass-lg transition-all duration-500 hover:-translate-y-2 cursor-pointer"
+        @click="selectedCard = card"
       >
         <div class="aspect-[4/3] overflow-hidden relative">
           <ProgramImg :mediaKey="card.mediaKey" />
@@ -50,6 +55,7 @@ function cardIcon(index) {
       </div>
     </div>
   </SectionShell>
+  <ProgramModal v-if="selectedCard" :card="selectedCard" @close="selectedCard = null" />
 </template>
 
 <script>
